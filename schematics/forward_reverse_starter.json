@@ -1,0 +1,48 @@
+{
+  "CleanupRegion": {
+    "xMin": 1.3,
+    "xMax": 11.2,
+    "yMin": 13.0,
+    "yMax": 19.5
+  },
+  "Wires": [
+    { "x1": 1.25, "y1": 18.0, "x2": 11.25, "y2": 18.0 },
+    { "x1": 2.25, "y1": 18.0, "x2": 2.25, "y2": 17.0 },
+    { "x1": 4.25, "y1": 18.0, "x2": 4.25, "y2": 17.0 },
+    { "x1": 2.25, "y1": 17.0, "x2": 4.25, "y2": 17.0 },
+    { "x1": 1.25, "y1": 15.0, "x2": 9.5, "y2": 15.0 },
+    { "x1": 2.25, "y1": 15.0, "x2": 2.25, "y2": 14.0 },
+    { "x1": 4.25, "y1": 15.0, "x2": 4.25, "y2": 14.0 },
+    { "x1": 2.25, "y1": 14.0, "x2": 4.25, "y2": 14.0 },
+    { "x1": 9.5, "y1": 18.0, "x2": 9.5, "y2": 15.0 }
+  ],
+  "Dots": [
+    { "x": 1.25, "y": 18.0 },
+    { "x": 11.25, "y": 18.0 },
+    { "x": 1.25, "y": 15.0 },
+    { "x": 2.25, "y": 18.0 },
+    { "x": 4.25, "y": 18.0 },
+    { "x": 2.25, "y": 15.0 },
+    { "x": 4.25, "y": 15.0 },
+    { "x": 9.5, "y": 18.0 }
+  ],
+  "Components": [
+    { "blockName": "HPB11", "x": 3.25, "y": 18.0, "attributes": { "TAG1": "PB1", "DESC1": "FORWARD" } },
+    { "blockName": "HCR21", "x": 3.25, "y": 17.0, "attributes": { "TAG2": "M1", "DESC1": "M1 SEAL-IN", "XREF": "0802" } },
+    { "blockName": "HCR22", "x": 6.25, "y": 18.0, "attributes": { "TAG2": "M2", "DESC1": "M2 INTERLOCK", "XREF": "0805" } },
+    { "blockName": "HCR1", "x": 8.5, "y": 18.0, "attributes": { "TAG1": "M1", "DESC1": "FORWARD COIL", "XREFNO": "0803", "XREFNC": "0805" }, "isCoil": true },
+    { "blockName": "HCR22", "x": 10.5, "y": 18.0, "attributes": { "TAG2": "OL", "DESC1": "OVERLOAD" } },
+    { "blockName": "HPB11", "x": 3.25, "y": 15.0, "attributes": { "TAG1": "PB2", "DESC1": "REVERSE" } },
+    { "blockName": "HCR21", "x": 3.25, "y": 14.0, "attributes": { "TAG2": "M2", "DESC1": "M2 SEAL-IN", "XREF": "0805" } },
+    { "blockName": "HCR22", "x": 6.25, "y": 15.0, "attributes": { "TAG2": "M1", "DESC1": "M1 INTERLOCK", "XREF": "0802" } },
+    { "blockName": "HCR1", "x": 8.5, "y": 15.0, "attributes": { "TAG1": "M2", "DESC1": "REVERSE COIL", "XREFNO": "0806", "XREFNC": "0802" }, "isCoil": true }
+  ],
+  "WireLabels": [
+    { "x": 4.75, "y": 18.0, "label": "4", "hasCircle": false },
+    { "x": 7.3, "y": 18.0, "label": "1", "hasCircle": false },
+    { "x": 9.2, "y": 18.0, "label": "3", "hasCircle": false },
+    { "x": 4.75, "y": 15.0, "label": "5", "hasCircle": false },
+    { "x": 7.3, "y": 15.0, "label": "2", "hasCircle": false }
+  ],
+  "Text": []
+}

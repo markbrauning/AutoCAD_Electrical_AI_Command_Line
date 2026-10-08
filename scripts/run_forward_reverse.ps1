@@ -1,0 +1,1 @@
+﻿& 'C:\Users\mbrauning\Documents\Repos\ACS_ACE_AI_Command_Line\scripts\Build-Schematic.ps1' -JsonPath 'C:\Users\mbrauning\Documents\Repos\ACS_ACE_AI_Command_Line\schematics\forward_reverse_starter.json'
